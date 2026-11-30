@@ -1073,8 +1073,8 @@
                 26524358
             ],
             "token_amount": {
-                "dvv": null,
-                "sdvt": null,
+                "dvv": 0,
+                "sdvt": 61129938553033514287104,
                 "csm": null,
                 "curated": null
             },
