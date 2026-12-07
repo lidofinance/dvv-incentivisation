@@ -1079,6 +1079,19 @@
                 "curated": null
             },
             "no_share": "0.50"
+        },
+        "89": {
+            "period": [
+                26524358,
+                26574609
+            ],
+            "token_amount": {
+                "dvv": null,
+                "sdvt": null,
+                "csm": null,
+                "curated": null
+            },
+            "no_share": "0.50"
         }
     }
 }
