@@ -1112,8 +1112,8 @@
                 26675036
             ],
             "token_amount": {
-                "dvv": null,
-                "sdvt": null,
+                "dvv": 0,
+                "sdvt": 53493640158998465347584,
                 "csm": null,
                 "curated": null
             },
